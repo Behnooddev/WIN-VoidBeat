@@ -1,0 +1,22 @@
+THIRD-PARTY NOTICES
+
+This file lists third-party software distributed with or used to
+build VoidBeat, along with license information. Entries are added
+as dependencies are introduced to the project; direct dependency
+licenses can be regenerated from package metadata using the license
+audit script (scripts/audit-licenses.mjs, added in a later phase).
+
+Format:
+
+  <package name> <version> — <license identifier>
+    <source URL>
+
+No third-party runtime dependencies have been introduced yet.
+Development tooling (TypeScript, ESLint, Prettier, Vitest, Vite,
+React) is not distributed with the application and is excluded from
+this list; their licenses are available via their respective npm
+package metadata.
+
+This document must not be edited to remove or alter an existing
+third-party notice. New entries must be appended as dependencies are
+added.

@@ -1,0 +1,77 @@
+/*
+ * Copyright © 2026 Behnood Shafiei
+ * All rights reserved.
+ *
+ * VoidBeat design tokens.
+ *
+ * Palette concept: a dark instrument console, not a dashboard. The
+ * background sits in near-black blue rather than pure black or warm
+ * grey. A single desaturated signal color (teal) is reserved for
+ * live/active audio state — playback, meters, triggered pads — so
+ * that "something is making sound" always reads at a glance. A
+ * separate indigo is used for selection and focus, so interaction
+ * state is never confused with audio state.
+ */
+
+:root {
+  /* Surfaces */
+  --vb-bg: #0b0d12;
+  --vb-surface: #14171f;
+  --vb-surface-raised: #1b1f2a;
+  --vb-border: #262b38;
+  --vb-border-strong: #333a4a;
+
+  /* Text */
+  --vb-text-primary: #e7e9ee;
+  --vb-text-secondary: #8b93a7;
+  --vb-text-tertiary: #5b6377;
+
+  /* Signal: reserved for audio activity (playback, meters, triggered pads) */
+  --vb-signal: #4fe3c1;
+  --vb-signal-dim: #2c7d6c;
+
+  /* Interaction: selection, focus, active navigation */
+  --vb-focus: #7c8cff;
+  --vb-focus-dim: #454f8f;
+
+  /* Status */
+  --vb-danger: #ff5d5d;
+  --vb-warning: #ffb454;
+
+  /* Typography */
+  --vb-font-ui: 'Inter', -apple-system, 'Segoe UI', sans-serif;
+  --vb-font-mono: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace;
+
+  --vb-font-size-xs: 11px;
+  --vb-font-size-sm: 13px;
+  --vb-font-size-md: 15px;
+  --vb-font-size-lg: 20px;
+
+  /* Spacing (4px base unit) */
+  --vb-space-1: 4px;
+  --vb-space-2: 8px;
+  --vb-space-3: 12px;
+  --vb-space-4: 16px;
+  --vb-space-6: 24px;
+  --vb-space-8: 32px;
+
+  /* Radii — kept small and consistent; VoidBeat is an instrument
+     panel, not a stack of rounded cards. */
+  --vb-radius-sm: 4px;
+  --vb-radius-md: 6px;
+
+  /* Motion */
+  --vb-motion-fast: 100ms ease-out;
+  --vb-motion-normal: 180ms ease-out;
+
+  /* Layout */
+  --vb-nav-rail-width: 72px;
+  --vb-transport-bar-height: 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --vb-motion-fast: 0ms;
+    --vb-motion-normal: 0ms;
+  }
+}
